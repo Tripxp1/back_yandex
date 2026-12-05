@@ -1,0 +1,11 @@
+body { background:#f7f8fa; color:#202938; }
+a { text-decoration:none; }
+.card { border:1px solid #e7eaf0; border-radius:14px; box-shadow:0 3px 12px rgba(20,30,50,.04); }
+.form-card { max-width:620px; background:white; padding:24px; border-radius:14px; border:1px solid #e7eaf0; }
+.form-card input, .form-card textarea, .form-card select { display:block; width:100%; padding:.55rem .75rem; border:1px solid #ced4da; border-radius:.375rem; }
+.avatar { width:76px; height:76px; border-radius:50%; object-fit:cover; }
+.profile-avatar { width:180px; height:180px; border-radius:50%; object-fit:cover; }
+.filter-box { background:white; padding:16px; border-radius:12px; border:1px solid #e7eaf0; }
+.skill-tag { margin:0 6px 8px 0; padding:8px 11px; }
+.skill-remove { border:0; background:transparent; color:inherit; font-weight:bold; margin-left:5px; }
+#skill-suggestions { max-width:420px; }
